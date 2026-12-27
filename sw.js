@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sjjg-review-pwa-v4';
+const CACHE_NAME = 'sjjg-review-pwa-v5';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
